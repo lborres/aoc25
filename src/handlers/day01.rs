@@ -1,6 +1,6 @@
 use tracing::debug;
 
-use crate::{handlers::Handler, reader::reader::{CsvInputReader, InputReader}};
+use crate::{handlers::Handler, input::reader::{CsvInputReader, InputReader}};
 
 pub struct Day01Handler;
 
